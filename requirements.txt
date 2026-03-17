@@ -1,0 +1,2 @@
+# No third-party dependencies — only Python standard library (ctypes)
+# Python 3.8+ required
